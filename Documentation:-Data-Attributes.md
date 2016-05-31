@@ -48,7 +48,7 @@ Initialize an OpenShare Google Maps instance with `data-open-share="google-maps"
 | data-open-share-views          | 'satellite', 'traffic', or 'transit'
 | data-open-share-zoom           | An integer that specifies the zoom level of the map.
 | data-open-share-search         | A Google Maps search query.
-| data-open-share-saddr          | Sets the starting point for directions searches. This can be a latitude,longitude or a query formatted address. If it is a query string that returns more than one result, the first result will be selected. If the value is left blank, then the user’s current location will be used.
+| data-open-share-saddr          | This can be a latitude,longitude or a query formatted address.
 | data-open-share-dadd           | Sets the end point for directions searches. Has the same format and behavior as saddr.
 | data-open-share-directions-mode| Method of transportation. Can be set to: driving, transit, bicycling or walking.
 
