@@ -105,36 +105,6 @@ Initialize an OpenShare Reddit instance with `data-open-share="reddit"` and cust
 | data-open-share-title          |
 | data-open-share-dynamic        | Fetch new attribute values on every share
 
-### Digg ####
-
-Initialize an OpenShare Digg instance with `data-open-share="digg"` and customize with the following.
-
-| Attribute                      | Notes
-| ------------------------------ | ----------------------------
-| data-open-share-url            | Required
-| data-open-share-title          |
-| data-open-share-dynamic        | Fetch new attribute values on every share
-
-### StumbleUpon ####
-
-Initialize an OpenShare Twitter instance with `data-open-share="digg"` and customize with the following.
-
-| Attribute                      | Notes
-| ------------------------------ | ----------------------------
-| data-open-share-url            | Required
-| data-open-share-title          |
-| data-open-share-dynamic        | Fetch new attribute values on every share
-
-### Delicious ####
-
-Initialize an OpenShare Twitter instance with `data-open-share="digg"` and customize with the following.
-
-| Attribute                      | Notes
-| ------------------------------ | ----------------------------
-| data-open-share-url            | Required
-| data-open-share-title          |
-| data-open-share-dynamic        | Fetch new attribute values on every share
-
 ### Email ####
 
 Initialize an OpenShare Email instance with `data-open-share="email"` and customize with the following.
