@@ -1,7 +1,7 @@
 
-## API Reference
+## Data Attributes API Reference
 
-Here is the complete OpenShare Data Attribute API reference. Each OpenShare instance can be initialized with `data-open-share="{platform}"`.
+Here is the complete OpenShare Data Attributes API reference. Each OpenShare instance can be initialized with `data-open-share="{platform}"`.
 
 ### Facebook ####
 
@@ -36,6 +36,21 @@ Initialize an OpenShare Google instance with `data-open-share="google"` and cust
 | ------------------------------ | ----------------------------
 | data-open-share-url            | Required
 | data-open-share-dynamic        | Fetch new attribute values on every share
+
+### Google Maps ####
+
+Initialize an OpenShare Google Maps instance with `data-open-share="google-maps"` and customize with the following.
+
+| Attribute                      | Value
+| ------------------------------ | ----------------------------
+| data-open-share-type           | 'display' or 'search' or 'directions'
+| data-open-share-center         | comma separated string of latitude,longitude.
+| data-open-share-views          | 'satellite', 'traffic', or 'transit'
+| data-open-share-zoom           | An integer that specifies the zoom level of the map.
+| data-open-share-search         | A Google Maps search query.
+| data-open-share-saddr          | Sets the starting point for directions searches. This can be a latitude,longitude or a query formatted address. If it is a query string that returns more than one result, the first result will be selected. If the value is left blank, then the user’s current location will be used.
+| data-open-share-dadd           | Sets the end point for directions searches. Has the same format and behavior as saddr.
+| data-open-share-directions-mode | Method of transportation. Can be set to: driving, transit, bicycling or walking.
 
 ### Pinterest ####
 
