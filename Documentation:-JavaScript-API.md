@@ -1,0 +1,3 @@
+```
+new OpenShare.count()
+```
