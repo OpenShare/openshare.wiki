@@ -42,19 +42,19 @@ JavaScript libraries can be large files.  To keep OpenShare smaller, you can `re
 
 ##### Examples:
 If you only need to create share nodes:
-`var share = require('open-share/share')`
+```var share = require('open-share/share')```
 
 Before:
-`var shareNode = new OpenShare.share(options, element)`
+```var shareNode = new OpenShare.share(options, element)```
 
 After:
-`var shareNode = new share(options, element)`
+```var shareNode = new share(options, element)```
 
 If you only need to create count nodes:
-`var count = require('open-share/count')`
+```var count = require('open-share/count')```
 
 Before:
-`var countNode = new OpenShare.count(options)`
+```var countNode = new OpenShare.count(options)```
 
 After:
-`var countNode = new count(options)`
+```var countNode = new count(options)```
