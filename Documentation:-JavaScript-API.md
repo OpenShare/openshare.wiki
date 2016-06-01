@@ -6,7 +6,7 @@ OpenShare JavaScript API reference.
 
 #### Share Options
 
-You can use the last word from all the [data attributes API](https://github.com/dsurgeons/OpenShare/wiki/Documentation:-Data-Attributes) as Share options in the JS API.
+You can use the last word from all the data attributes in the [data attributes API](https://github.com/dsurgeons/OpenShare/wiki/Documentation:-Data-Attributes) as Share options in the JS API.
 
 `type`: Name of the service. e.g. 'Twitter', 'Facebook', 'Github', etc..
 
