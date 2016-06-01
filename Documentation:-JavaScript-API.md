@@ -58,7 +58,21 @@ You can use the last word from all the data attributes in the [data attributes A
 
 `username`: (Flickr, Codepen, Instagram, Snapchat) Set the username to follow or share.
 
+`type`: (Google Maps) 'display', 'search', or 'directions'.
+
 `search`: (Google Maps) Sets a search query in Google Maps.
+
+`center`: (Google Maps) comma separated string of latitude,longitude.
+
+`views`: (Google Maps) 'satellite', 'traffic', or 'transit'.
+
+`zoom`: (Google Maps) An integer that specifies the zoom level of the map.
+
+`saddr`: (Google Maps) This can be a latitude,longitude or a query formatted address.
+
+`dadd`: (Google Maps) Sets the end point for directions searches. Has the same format and behavior as saddr.
+
+`directions-mode`: (Google Maps) Method of transportation. Can be set to: driving, transit, bicycling or walking.
 
 `repo`: (Github) Sets a repo to share or post a Github issue in.
 
