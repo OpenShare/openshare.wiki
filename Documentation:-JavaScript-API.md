@@ -69,3 +69,19 @@ You can use the last word from all the [data attributes API](https://github.com/
 `view`: (Codepen) Sets the view to open Codepen in.
 
 `pen`: (Codepen) Sets the pen to open.
+
+
+### `new OpenShare.count(options, element)`
+
+#### Count Options
+
+`type`: The service to get a count from.
+
+`url`: URL to get a count from.
+
+`element`: Element to create a count node of. (Default: `<span>`)
+
+`classes`: Array of classes to give the count node.
+
+`appendTo`: Element to append the count node to.
+
