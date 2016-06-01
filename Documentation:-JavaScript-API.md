@@ -58,3 +58,14 @@ You can use the last word from all the [data attributes API](https://github.com/
 
 `username`: (Flickr, Codepen, Instagram, Snapchat) Set the username to follow or share.
 
+`search`: (Google Maps) Sets a search query in Google Maps.
+
+`repo`: (Github) Sets a repo to share or post a Github issue in.
+
+`issue`: (Github) Sets the issue title for a Github issue.
+
+`shot`: (Dribbble) Sets the Dribbble shot to share.
+
+`view`: (Codepen) Sets the view to open Codepen in.
+
+`pen`: (Codepen) Sets the pen to open.
