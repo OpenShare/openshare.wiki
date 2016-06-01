@@ -41,7 +41,7 @@ Initialize an OpenShare Google instance with `data-open-share="google"` and cust
 
 Initialize an OpenShare Google Maps instance with `data-open-share="google-maps"` and customize with the following.
 
-| Attribute                      | Value
+| Attribute                      | Notes
 | ------------------------------ | ----------------------------
 | data-open-share-type           | 'display' or 'search' or 'directions'
 | data-open-share-center         | comma separated string of latitude,longitude.
@@ -144,7 +144,7 @@ Initialize an OpenShare Email instance with `data-open-share="email"` and custom
 
 | Attribute                      | Notes
 | ------------------------------ | ----------------------------
-| data-open-share-url            | Full Dribbble show url
+| data-open-share-url            | Full Dribbble shot url
 | data-open-share-shot           | shot  (for use instead of full Dribbble url)
 | data-open-share-dynamic        | Fetch new attribute values on every share
 
