@@ -11,7 +11,7 @@ The fastest way to get started with OpenShare is to include a link from the CDN 
 
 #### Download
 
-cdn.rawgit.com doesn't guarantee up time.  If you want to be safe, you can download the [minified OpenShare.js file](https://github.com/dsurgeons/OpenShare/blob/master/dist/open-share.js) directly.
+The CDN doesn't guarantee up time.  If you want to be safe, you can download the [minified OpenShare.js file](https://github.com/dsurgeons/OpenShare/blob/master/dist/open-share.js) directly.
 
 ```
 <!doctype html>
