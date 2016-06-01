@@ -2,7 +2,7 @@
 
 The fastest way to get started with OpenShare is to include a link from the CDN in a script tag just below your closing body tag.
 
-```
+```js
 <!doctype html>
 <body>
   <script src='https://cdn.rawgit.com/dsurgeons/OpenShare/master/dist/open-share.js'></script>
