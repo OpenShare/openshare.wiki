@@ -28,11 +28,15 @@ You can install OpenShare through npm:
 npm install open-share --save
 ```
 
+---
+
 `require` it in your js file:
 
 ```
 var OpenShare = require('open-share')
 ```
+
+---
 
 If you are not using the OpenShare JS API (only the data attribute API) then all you need to do is:
 
