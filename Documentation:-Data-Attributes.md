@@ -115,3 +115,45 @@ Initialize an OpenShare Email instance with `data-open-share="email"` and custom
 | data-open-share-subject        | 
 | data-open-share-body           |
 | data-open-share-dynamic        | Fetch new attribute values on every share
+
+### Flickr ###
+
+| Attribute                      | Notes
+| ------------------------------ | ----------------------------
+| data-open-share-username       | Required. Username
+| data-open-share-dynamic        | Fetch new attribute values on every share
+
+### whatsapp ###
+
+| Attribute                      | Notes
+| ------------------------------ | ----------------------------
+| data-open-share-text           | Required. Text message.
+| data-open-share-dynamic        | Fetch new attribute values on every share
+
+### Github ###
+
+| Attribute                      | Notes
+| ------------------------------ | ----------------------------
+| data-open-share-url            | Full Github repo url
+| data-open-share-repo           | user/repo  (for use instead of full Github repo url)
+| data-open-share-issue          | Issue title
+| data-open-share-body           | Issue body
+| data-open-share-dynamic        | Fetch new attribute values on every share
+
+### Dribbble ###
+
+| Attribute                      | Notes
+| ------------------------------ | ----------------------------
+| data-open-share-url            | Full Dribbble show url
+| data-open-share-shot           | shot  (for use instead of full Dribbble url)
+| data-open-share-dynamic        | Fetch new attribute values on every share
+
+### Codepen ###
+
+| Attribute                      | Notes
+| ------------------------------ | ----------------------------
+| data-open-share-url            | Full Codepen url
+| data-open-share-username       | (for use instead of full codepen url)
+| data-open-share-view           | (for use instead of full codepen url)
+| data-open-share-pen            | (for use instead of full codepen url)
+| data-open-share-dynamic        | Fetch new attribute values on every share
