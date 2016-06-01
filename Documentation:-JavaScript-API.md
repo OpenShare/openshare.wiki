@@ -22,67 +22,95 @@ You can use the last word from all the data attributes in the [data attributes A
 
 `classes`: An array of classes to be added to the Share Node.
 
-`text`:  (Twitter) String to tweet.
+##### Twitter
 
-`via`: (Twitter) via @{twitter user}
+`text`:  String to tweet.
 
-`hashtags`: (Twitter) List of hashtags to tweet.
+`via`: via @{twitter user}
 
-`related`: (Twitter) Sets related items to url.
+`hashtags`: List of hashtags to tweet.
 
-`tweetId`: (Twitter) Tweet to retweet.
+`related`: Sets related items to url.
 
-`screenName`: (Twitter) User to follow.
+`tweetId`: Tweet to retweet.
 
-`userId`: (Twitter) User to follow.
+`screenName`: User to follow.
 
-`link`: (Facebook, Pinterest) Link to share.
+`userId`: User to follow.
 
-`picture`: (Facebook) Photo to share.
+##### Facebook
 
-`caption`: (Facebook) Caption for picture.
+`link`: Link to share.
 
-`description`: (Facebook, Pinterest) Description of picture.
+`picture`: Photo to share.
 
-`video`: (Youtube) Video ID to share.
+`caption`: Caption for picture.
 
-`user`: (Youtube) User to subscribe to.
+`description`: Description of picture.
 
-`media`: (Pinterest) Photo to share.
+##### YouTube
 
-`to`: (Email) Email address to send to.
+`video`: Video ID to share.
 
-`subject`: (Email) Subject of the email.
+`user`: User to subscribe to.
 
-`body`: (Email, Github) Body of the email or Github issue.
+##### Pinterest
 
-`username`: (Flickr, Codepen, Instagram, Snapchat) Set the username to follow or share.
+`media`: Photo to share.
 
-`type`: (Google Maps) 'display', 'search', or 'directions'.
+`description`: Description of picture.
 
-`search`: (Google Maps) Sets a search query in Google Maps.
+`link`: Link to share.
 
-`center`: (Google Maps) comma separated string of latitude,longitude.
+##### Email
 
-`views`: (Google Maps) 'satellite', 'traffic', or 'transit'.
+`to`: Email address to send to.
 
-`zoom`: (Google Maps) An integer that specifies the zoom level of the map.
+`subject`: Subject of the email.
 
-`saddr`: (Google Maps) This can be a latitude,longitude or a query formatted address.
+`body`:  Body of the email.
 
-`dadd`: (Google Maps) Sets the end point for directions searches. Has the same format and behavior as saddr.
+##### Flickr, Instagram, Snapchat
 
-`directionsMode`: (Google Maps) Method of transportation. Can be set to: driving, transit, bicycling or walking.
+`username`: Set the username to follow or share.
 
-`repo`: (Github) Sets a repo to share or post a Github issue in.
+##### Google Maps
 
-`issue`: (Github) Sets the issue title for a Github issue.
+`type`: 'display', 'search', or 'directions'.
 
-`shot`: (Dribbble) Sets the Dribbble shot to share.
+`search`: Sets a search query in Google Maps.
 
-`view`: (Codepen) Sets the view to open Codepen in.
+`center`: comma separated string of latitude,longitude.
 
-`pen`: (Codepen) Sets the pen to open.
+`views`: 'satellite', 'traffic', or 'transit'.
+
+`zoom`: An integer that specifies the zoom level of the map.
+
+`saddr`: This can be a latitude,longitude or a query formatted address.
+
+`dadd`: Sets the end point for directions searches. Has the same format and behavior as saddr.
+
+`directionsMode`: Method of transportation. Can be set to: driving, transit, bicycling or walking.
+
+##### type: Github
+
+`repo`: Sets a repo to share or post a Github issue in.
+
+`issue`: Sets the issue title for a Github issue.
+
+`body`: Body of Github issue.
+
+##### Dribbble
+
+`shot`: Sets the Dribbble shot to share.
+
+##### Codepen
+
+`username`: Set the username to follow or share.
+
+`view`: Sets the view to open Codepen in.
+
+`pen`: Sets the pen to open.
 
 
 ### `new OpenShare.count(options, element)`
