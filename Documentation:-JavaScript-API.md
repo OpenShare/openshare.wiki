@@ -6,6 +6,8 @@ OpenShare JavaScript API reference.
 
 #### Share Options
 
+You can use the last word from all the [data attributes API](https://github.com/dsurgeons/OpenShare/wiki/Documentation:-Data-Attributes) as Share options in the JS API.
+
 `type`: Name of the service. e.g. 'Twitter', 'Facebook', 'Github', etc..
 
 `url`: URL being shared.
@@ -52,4 +54,7 @@ OpenShare JavaScript API reference.
 
 `subject`: (Email) Subject of the email.
 
-`body`: (Email, Github) Body of the email or Github issue. 
+`body`: (Email, Github) Body of the email or Github issue.
+
+`username`: (Flickr, Codepen, Instagram, Snapchat) Set the username to follow or share.
+
