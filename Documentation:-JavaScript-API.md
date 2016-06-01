@@ -72,7 +72,7 @@ You can use the last word from all the data attributes in the [data attributes A
 
 `dadd`: (Google Maps) Sets the end point for directions searches. Has the same format and behavior as saddr.
 
-`directions-mode`: (Google Maps) Method of transportation. Can be set to: driving, transit, bicycling or walking.
+`directionsMode`: (Google Maps) Method of transportation. Can be set to: driving, transit, bicycling or walking.
 
 `repo`: (Github) Sets a repo to share or post a Github issue in.
 
