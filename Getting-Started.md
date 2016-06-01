@@ -1,4 +1,4 @@
-#### CDN
+#### CDN1
 
 The fastest way to get started with OpenShare is to include a link from the CDN in a script tag just below your closing body tag.
 
