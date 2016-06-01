@@ -55,13 +55,13 @@ If you only need to create share nodes:
 var share = require('open-share/share')
 ```
 
-> Before:
+> Before
 
 ```
 var shareNode = new OpenShare.share(options, element)
 ```
 
-> After:
+> After
 
 ```
 var shareNode = new share(options, element)
@@ -74,13 +74,13 @@ If you only need to create count nodes:
 var count = require('open-share/count')
 ```
 
-> Before:
+> Before
 
 ```
 var countNode = new OpenShare.count(options)
 ```
 
-> After:
+> After
 
 ```
 var countNode = new count(options)
