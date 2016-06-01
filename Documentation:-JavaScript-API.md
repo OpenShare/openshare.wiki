@@ -92,7 +92,7 @@ You can use the last word from all the data attributes in the [data attributes A
 
 `directionsMode`: Method of transportation. Can be set to: driving, transit, bicycling or walking.
 
-##### type: Github
+##### Github
 
 `repo`: Sets a repo to share or post a Github issue in.
 
