@@ -1,4 +1,4 @@
-### Welcome to the OpenShare documentation
+**Welcome to the OpenShare documentation**
 
 * [Getting Started](https://github.com/dsurgeons/OpenShare/wiki/1.-Getting-Started)
 * [Data Attribute API](https://github.com/dsurgeons/OpenShare/wiki/2.-Data-Attribute-API)
